@@ -1,0 +1,10 @@
+{
+  "task_name": "oily_metal_part_com_slip_reject",
+  "object_mass_kg": 1.35,
+  "lift_accel_mps2": 2.5,
+  "friction_coeff": 0.22,
+  "finger_normal_forces_n": [19.5, 8.0, 8.0],
+  "lever_arm_m": 0.09,
+  "com_offset_m": 0.032,
+  "grasp_span_m": 0.048
+}

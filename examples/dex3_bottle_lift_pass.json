@@ -1,0 +1,10 @@
+{
+  "task_name": "g1_dex3_lab_reagent_bottle_lift",
+  "object_mass_kg": 0.62,
+  "lift_accel_mps2": 1.8,
+  "friction_coeff": 0.58,
+  "finger_normal_forces_n": [12.5, 7.0, 7.0],
+  "lever_arm_m": 0.045,
+  "com_offset_m": 0.006,
+  "grasp_span_m": 0.068
+}
