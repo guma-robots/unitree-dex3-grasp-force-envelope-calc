@@ -9,6 +9,10 @@
 
 A pure-Python, zero-dependency static calculator for Unitree `G1 + Dex3-1` three-finger dexterous hand researchers. Before teleoperating or deploying manipulation policies on real payloads, check whether your target object weight, vertical lift acceleration, Coulomb friction coefficient, finger normal forces `[thumb, index, middle]`, phalanx torque limit, and center-of-mass (CoM) offset stay inside safe non-slip and mechanical boundaries.
 
+<!-- HERO_VISUAL_30S:START -->
+> **30-Second Unitree G1 + Dex3-1 Check:** `git clone https://github.com/guma-robots/unitree-dex3-grasp-force-envelope-calc.git && cd unitree-dex3-grasp-force-envelope-calc && PYTHONPATH=src python3 -m unitree_dex3_grasp.cli demo` · [DAQ Center Workbench](https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=readme_hero&utm_campaign=unitree-dex3-grasp-force-envelope-calc) · [G1 / Dex3 Hardware Quote (GUMA)](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_hero&utm_campaign=unitree-dex3-grasp-force-envelope-calc) · [48-Pt Used G1 (JiFuBao)](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_hero&utm_campaign=unitree-dex3-grasp-force-envelope-calc)
+<!-- HERO_VISUAL_30S:END -->
+
 ## Static Grasp Envelope Gates
 
 | Check Dimension | Default Dex3-1 Threshold | Gate Outcome |
